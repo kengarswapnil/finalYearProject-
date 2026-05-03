@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:7777/api",
+  baseURL: "https://finalyearproject-vanl.onrender.com/api",
   withCredentials: true, 
 });
 
